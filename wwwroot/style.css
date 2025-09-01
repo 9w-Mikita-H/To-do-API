@@ -1,0 +1,119 @@
+/* Применяем Fira Mono ко всему */
+* {
+    font-family: 'Fira Mono', monospace;
+    box-sizing: border-box;
+}
+
+/* Центрируем весь контент по горизонтали */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 40px;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+h1 {
+    color: #9b0d2c; /* темно-розовый */
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    padding: 8px;
+    width: 250px;
+    border: 1px solid #e94f6d;
+    border-radius: 4px;
+}
+
+button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    background-color: #e94f6d;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: normal; /* без жирности */
+}
+
+button:hover {
+    background-color: #d93c57;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+li {
+    position: relative; /* Для позиционирования статуса */
+    background: #f9d9e0;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 250px;
+    max-width: 100%;
+    word-wrap: break-word; /* Позволяем переносить длинные слова */
+}
+
+/* Статус задачи (правый верхний угол) */
+.task-status {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #e94f6d;
+    color: #ffffff;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: normal; /* без жирности */
+}
+
+/* Заголовок задачи */
+.task-title {
+    margin-bottom: 5px;
+    max-width: calc(100% - 90px); /* оставляем место для статуса справа */
+    font-weight: normal; /* без жирности */
+    overflow-wrap: break-word; /* перенос длинных слов */
+    word-break: break-word;
+}
+
+/* Контейнер для кнопок под задачей */
+.task-buttons {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    width: 100%; /* Контейнер растянут на всю ширину li */
+    justify-content: flex-start;
+}
+
+/* Кнопки задач */
+li button {
+    background-color: #e94f6d;
+    font-weight: normal; /* без жирности */
+}
+
+li button:hover {
+    background-color: #d93c57;
+}
+
+li button:last-child {
+    background-color: #9b0d2c;
+}
+
+li button:last-child:hover {
+    background-color: #6f0920;
+}
